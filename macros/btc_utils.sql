@@ -7,5 +7,4 @@
 	where to_date(replace(snapped_at,' UTC','')) = current_date()
 )
 
-
-(% endmacro %)
+{% endmacro %}
