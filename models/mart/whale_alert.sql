@@ -19,4 +19,4 @@ w.total_sent,
 w.tx_count,
 {{convert_to_usd('w.total_sent')}} as total_sent_usd
 from WHALES w
-cross join LATEST_PRICE p
+order by total_sent desc
